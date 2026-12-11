@@ -1,10 +1,10 @@
 {
-  "version": "5.0.3",
+  "version": "5.0.4",
   "mandatory": false,
-  "reason": "5.0.3: signed update manifests are now required",
+  "reason": "5.0.4: DPI probe in the selftest, current rebuild of every app",
   "assets": [
-    { "name": "CaisTools.exe", "version": "5.0.3", "size": 306688, "sha1": "8649b5f4f11e55bce9e71427bab25e8dcfaf7a04", "sha256": "bb7f1c0f34b74cf5ae475aff36a663c157ba5530adb69294f8f4d1cf2ea3c9fd" },
-    { "name": "CaisTools-Setup.exe", "version": "5.0.3", "size": 498688, "sha1": "8728e8e56d5c3b961372406d3bb0558a62837bc8", "sha256": "499246a7d412f9af20765f6182e9ff7f0f036a5e09f494d7ba94e74734cd8390" },
-    { "name": "Modpacks.exe", "version": "5.0.0", "size": 430080, "sha1": "80b0e92ff2a582090985af1ce84967833da02534", "sha256": "15104263d395bb7d1b1fba0a0c6df22b7e1752e3943110fdf8d4fa5290a38207" }
+    { "name": "CaisTools.exe", "version": "5.0.4", "size": 307712, "sha1": "b584c6f3a27eb2cd46dcf7ccf0e2d3fa746ed077", "sha256": "73b2dd3918bff3e0576cd2f59acc42ef38ee0ad0a061ee07b9e65ccf47ec3766" },
+    { "name": "CaisTools-Setup.exe", "version": "5.0.4", "size": 499712, "sha1": "8de99374785c333498eb960567230cfed171ae59", "sha256": "9348e6ac32d0ce1cf2d8c4cf48d4fa369c16bcd450fe40a0db7da1f1d8be18b7" },
+    { "name": "Modpacks.exe", "version": "5.0.0", "size": 431104, "sha1": "7b4709db6850f98513e4e8d6ba4987bb0959dbf9", "sha256": "34c9418bb3fc41b05b825393838636382123c41e2d8e6ffca4d9681460ededfb" }
   ]
 }
