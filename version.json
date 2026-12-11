@@ -1,10 +1,10 @@
 {
-  "version": "5.0.0",
+  "version": "5.0.1",
   "mandatory": false,
-  "reason": "5.0.0: CAiS Tools plan complete - safer updater, card sets, diagnostics, DPI support",
+  "reason": "5.0.1: the update signing key ships in this build",
   "assets": [
-    { "name": "CaisTools.exe", "version": "5.0.0", "size": 305152, "sha1": "01bd53d017424e0f78ba396788e756f345761091", "sha256": "cb10d9be11cbbfe98dc162b0b85dab5b2fdf2bbea7db21172a3290034b16f662" },
-    { "name": "CaisTools-Setup.exe", "version": "5.0.0", "size": 497152, "sha1": "0561f3821b68a6f559957aa0e87cbcd33dfa42cd", "sha256": "69587c684aa99304f030e61f0c507d0416b236c4d641ae4500fa2f81d40ca9d9" },
+    { "name": "CaisTools.exe", "version": "5.0.1", "size": 306176, "sha1": "cb9b2d68b5a95ec6228867a2454f70b17bc6c2ec", "sha256": "289466b2594e8d94888634932aa34dc8ae7808d053538843876eae2eb515ad12" },
+    { "name": "CaisTools-Setup.exe", "version": "5.0.1", "size": 498176, "sha1": "dfe638675bbe8f757a19a6de5824c6551a6f7e5f", "sha256": "c70906d9197b774227a5c608f03cb76d56395f5823e9952f660c5c7b2b18b795" },
     { "name": "Modpacks.exe", "version": "5.0.0", "size": 430080, "sha1": "80b0e92ff2a582090985af1ce84967833da02534", "sha256": "15104263d395bb7d1b1fba0a0c6df22b7e1752e3943110fdf8d4fa5290a38207" }
   ]
 }
