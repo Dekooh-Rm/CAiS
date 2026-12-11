@@ -1,10 +1,10 @@
 {
-  "version": "5.0.2",
+  "version": "5.0.3",
   "mandatory": false,
-  "reason": "5.0.2: the update manifest is now signed",
+  "reason": "5.0.3: signed update manifests are now required",
   "assets": [
-    { "name": "CaisTools.exe", "version": "5.0.2", "size": 306688, "sha1": "ab6ca14433b49141af133cb4439c3760dfe7b9e8", "sha256": "91fa08018d40ec2c9b712c36636108eaaf78004d6464301049c6ea50fe944876" },
-    { "name": "CaisTools-Setup.exe", "version": "5.0.2", "size": 498688, "sha1": "91aa5345396fcedc81b0ac7b8392cdcf23c71316", "sha256": "6bf372112e725fd51ed40bb6cf38c491d7db5de50c532b8635ea085995dcf0e9" },
+    { "name": "CaisTools.exe", "version": "5.0.3", "size": 306688, "sha1": "8649b5f4f11e55bce9e71427bab25e8dcfaf7a04", "sha256": "bb7f1c0f34b74cf5ae475aff36a663c157ba5530adb69294f8f4d1cf2ea3c9fd" },
+    { "name": "CaisTools-Setup.exe", "version": "5.0.3", "size": 498688, "sha1": "8728e8e56d5c3b961372406d3bb0558a62837bc8", "sha256": "499246a7d412f9af20765f6182e9ff7f0f036a5e09f494d7ba94e74734cd8390" },
     { "name": "Modpacks.exe", "version": "5.0.0", "size": 430080, "sha1": "80b0e92ff2a582090985af1ce84967833da02534", "sha256": "15104263d395bb7d1b1fba0a0c6df22b7e1752e3943110fdf8d4fa5290a38207" }
   ]
 }
