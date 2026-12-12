@@ -1,10 +1,10 @@
 {
-  "version": "5.0.5",
-  "mandatory": false,
-  "reason": "5.0.5: hardening round 2 - safe rename-swap updates, better recovery, one updater, one version source",
+  "version": "5.0.6",
+  "mandatory": true,
+  "reason": "5.0.6: key rotation step 1 - carries the next signing key, required",
   "assets": [
-    { "name": "CaisTools.exe", "version": "5.0.5", "size": 317440, "sha1": "c5659d9f926157f60e6b13cf67118a803d0327cb", "sha256": "f004fb6154c186e4c6437d44e770d87d2e3e28cf76fcefbbea0d7a407cd2bf56" },
-    { "name": "CaisTools-Setup.exe", "version": "5.0.5", "size": 512512, "sha1": "239ec406e121c5365182b92df3c366809186813e", "sha256": "78d0d9e19fe4f888b9084726496f4d027b7e3e0939505b29926eec8d903bc16d" },
-    { "name": "Modpacks.exe", "version": "5.0.5", "size": 436736, "sha1": "01b3522383cf2bf45312cb104f5d471c2feab1dd", "sha256": "4acb82c08f7b65f60b2c05ba46bc087fba19c181cbd4146a64e56020c467123f" }
+    { "name": "CaisTools.exe", "version": "5.0.6", "size": 321536, "sha1": "9ea9f3641a170e0e77f5fd00499508bb7770bacd", "sha256": "c8583182be65743281453e8e003b6141bbd934b28eb0e55248f2d35a5df22fe5" },
+    { "name": "CaisTools-Setup.exe", "version": "5.0.6", "size": 516608, "sha1": "a219f624e6b662eb15b2e618058897babd28996e", "sha256": "eb5b341a7760dd68832e89f4bdf7fd07dd0a0b0732ad731d79ff201811b0d675" },
+    { "name": "Modpacks.exe", "version": "5.0.6", "size": 438784, "sha1": "a3bbe9cd381819b4351d1aca8771b75f7fff40b5", "sha256": "c27530c2e3f4ac65fd81e3667491962f35f644f989b493cb1700ec12ebe7619c" }
   ]
 }
