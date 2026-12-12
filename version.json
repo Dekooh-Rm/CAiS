@@ -1,10 +1,10 @@
 {
-  "version": "5.0.4",
+  "version": "5.0.5",
   "mandatory": false,
-  "reason": "5.0.4: DPI probe in the selftest, current rebuild of every app",
+  "reason": "5.0.5: hardening round 2 - safe rename-swap updates, better recovery, one updater, one version source",
   "assets": [
-    { "name": "CaisTools.exe", "version": "5.0.4", "size": 307712, "sha1": "b584c6f3a27eb2cd46dcf7ccf0e2d3fa746ed077", "sha256": "73b2dd3918bff3e0576cd2f59acc42ef38ee0ad0a061ee07b9e65ccf47ec3766" },
-    { "name": "CaisTools-Setup.exe", "version": "5.0.4", "size": 499712, "sha1": "8de99374785c333498eb960567230cfed171ae59", "sha256": "9348e6ac32d0ce1cf2d8c4cf48d4fa369c16bcd450fe40a0db7da1f1d8be18b7" },
-    { "name": "Modpacks.exe", "version": "5.0.0", "size": 431104, "sha1": "7b4709db6850f98513e4e8d6ba4987bb0959dbf9", "sha256": "34c9418bb3fc41b05b825393838636382123c41e2d8e6ffca4d9681460ededfb" }
+    { "name": "CaisTools.exe", "version": "5.0.5", "size": 317440, "sha1": "c5659d9f926157f60e6b13cf67118a803d0327cb", "sha256": "f004fb6154c186e4c6437d44e770d87d2e3e28cf76fcefbbea0d7a407cd2bf56" },
+    { "name": "CaisTools-Setup.exe", "version": "5.0.5", "size": 512512, "sha1": "239ec406e121c5365182b92df3c366809186813e", "sha256": "78d0d9e19fe4f888b9084726496f4d027b7e3e0939505b29926eec8d903bc16d" },
+    { "name": "Modpacks.exe", "version": "5.0.5", "size": 436736, "sha1": "01b3522383cf2bf45312cb104f5d471c2feab1dd", "sha256": "4acb82c08f7b65f60b2c05ba46bc087fba19c181cbd4146a64e56020c467123f" }
   ]
 }
