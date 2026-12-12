@@ -1,21 +1,21 @@
 {
-  "version": "5.0.8",
+  "version": "5.0.9",
   "mandatory": false,
-  "reason": "5.0.8: the Apply Change tab gets a Cards file button, and the card runner improvements behind it",
+  "reason": "5.0.9: the Apply Change window is now Gate, with a Run docs gate button that checks the docs in the app",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.0.8",
-      "size": 327168,
-      "sha1": "df5d7b822b25f783026dc765a59858755f6d9fda",
-      "sha256": "2121852334219ab2df7fe5fe1b211bd90d07b57d1a6c1c2b92b1f50858dfa1d5"
+      "version": "5.0.9",
+      "size": 329216,
+      "sha1": "393b36bd7aad675cafeaf5021ad13d63cb1771be",
+      "sha256": "af28a943eb93e11bbdbfa3dc99fbd6b216d10a139ba47d6ad0a56008912ca268"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.0.8",
-      "size": 523264,
-      "sha1": "7d970387503c6a3047d72b4dde16110c19fa3b83",
-      "sha256": "a156e174422d2e2734ab946e90eee8b04af6cacd8f8be4eb40f392d016333769"
+      "version": "5.0.9",
+      "size": 525312,
+      "sha1": "2e5d33061293d3977461e2d9d1e2deb0408c280e",
+      "sha256": "b188dcfa8334428c9c3ad57f3a1bebad6922142a02588c0a529497541bfdfe80"
     },
     {
       "name": "Modpacks.exe",
