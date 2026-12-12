@@ -1,21 +1,21 @@
 {
-  "version": "5.0.9",
+  "version": "5.0.11",
   "mandatory": false,
-  "reason": "5.0.9: the Apply Change window is now Gate, with a Run docs gate button that checks the docs in the app",
+  "reason": "5.0.11: the Gate window gets an Orchestrator (guarded preset tasks and app buttons) next to Apply changes",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.0.9",
-      "size": 329216,
-      "sha1": "393b36bd7aad675cafeaf5021ad13d63cb1771be",
-      "sha256": "af28a943eb93e11bbdbfa3dc99fbd6b216d10a139ba47d6ad0a56008912ca268"
+      "version": "5.0.11",
+      "size": 343040,
+      "sha1": "706e0e5735cb4d74a998b5c4787defb4f7ee26dc",
+      "sha256": "7a200a0cfa1fed3a4481434f6ac54e3610369025770193b0759f68d2a057d800"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.0.9",
-      "size": 525312,
-      "sha1": "2e5d33061293d3977461e2d9d1e2deb0408c280e",
-      "sha256": "b188dcfa8334428c9c3ad57f3a1bebad6922142a02588c0a529497541bfdfe80"
+      "version": "5.0.11",
+      "size": 539136,
+      "sha1": "0f5cb3a1534f64b7cc7bc84d659150c0123907da",
+      "sha256": "718f45c1c52312ad7fb23b850fa557bb37e94ee36c316c4f8b4256b519616ce9"
     },
     {
       "name": "Modpacks.exe",
