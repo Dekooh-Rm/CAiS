@@ -1,10 +1,28 @@
 {
-  "version": "5.0.7",
+  "version": "5.0.8",
   "mandatory": false,
-  "reason": "5.0.7: key rotation step 2 - signed with the 3072-bit key",
+  "reason": "5.0.8: the Apply Change tab gets a Cards file button, and the card runner improvements behind it",
   "assets": [
-    { "name": "CaisTools.exe", "version": "5.0.7", "size": 324608, "sha1": "acb3b235c43edf9da1d21ff5075f361d7102a8fe", "sha256": "16f602e3b1abd8ac7692472bcfc021bf039fadd0c4d4ccbe097cd0d9d68405f1" },
-    { "name": "CaisTools-Setup.exe", "version": "5.0.7", "size": 520704, "sha1": "af1df9e9271a43455eba26fad2263c78c57d823a", "sha256": "8dbb5ceeb91b6ea20fb0787800bd9d063aa07a35d96b2a6961453ed3b972681b" },
-    { "name": "Modpacks.exe", "version": "5.0.7", "size": 441344, "sha1": "0d4cfa3a8542c5d1d89057f239b088483ca4b865", "sha256": "4c59574dec0d341823468c82e597579d31e910fce3366afd875ee65dcba7f707" }
+    {
+      "name": "CaisTools.exe",
+      "version": "5.0.8",
+      "size": 327168,
+      "sha1": "df5d7b822b25f783026dc765a59858755f6d9fda",
+      "sha256": "2121852334219ab2df7fe5fe1b211bd90d07b57d1a6c1c2b92b1f50858dfa1d5"
+    },
+    {
+      "name": "CaisTools-Setup.exe",
+      "version": "5.0.8",
+      "size": 523264,
+      "sha1": "7d970387503c6a3047d72b4dde16110c19fa3b83",
+      "sha256": "a156e174422d2e2734ab946e90eee8b04af6cacd8f8be4eb40f392d016333769"
+    },
+    {
+      "name": "Modpacks.exe",
+      "version": "5.0.7",
+      "size": 441344,
+      "sha1": "0d4cfa3a8542c5d1d89057f239b088483ca4b865",
+      "sha256": "4c59574dec0d341823468c82e597579d31e910fce3366afd875ee65dcba7f707"
+    }
   ]
 }
