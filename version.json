@@ -1,10 +1,10 @@
 {
-  "version": "5.0.6",
-  "mandatory": true,
-  "reason": "5.0.6: key rotation step 1 - carries the next signing key, required",
+  "version": "5.0.7",
+  "mandatory": false,
+  "reason": "5.0.7: key rotation step 2 - signed with the 3072-bit key",
   "assets": [
-    { "name": "CaisTools.exe", "version": "5.0.6", "size": 321536, "sha1": "9ea9f3641a170e0e77f5fd00499508bb7770bacd", "sha256": "c8583182be65743281453e8e003b6141bbd934b28eb0e55248f2d35a5df22fe5" },
-    { "name": "CaisTools-Setup.exe", "version": "5.0.6", "size": 516608, "sha1": "a219f624e6b662eb15b2e618058897babd28996e", "sha256": "eb5b341a7760dd68832e89f4bdf7fd07dd0a0b0732ad731d79ff201811b0d675" },
-    { "name": "Modpacks.exe", "version": "5.0.6", "size": 438784, "sha1": "a3bbe9cd381819b4351d1aca8771b75f7fff40b5", "sha256": "c27530c2e3f4ac65fd81e3667491962f35f644f989b493cb1700ec12ebe7619c" }
+    { "name": "CaisTools.exe", "version": "5.0.7", "size": 324608, "sha1": "acb3b235c43edf9da1d21ff5075f361d7102a8fe", "sha256": "16f602e3b1abd8ac7692472bcfc021bf039fadd0c4d4ccbe097cd0d9d68405f1" },
+    { "name": "CaisTools-Setup.exe", "version": "5.0.7", "size": 520704, "sha1": "af1df9e9271a43455eba26fad2263c78c57d823a", "sha256": "8dbb5ceeb91b6ea20fb0787800bd9d063aa07a35d96b2a6961453ed3b972681b" },
+    { "name": "Modpacks.exe", "version": "5.0.7", "size": 441344, "sha1": "0d4cfa3a8542c5d1d89057f239b088483ca4b865", "sha256": "4c59574dec0d341823468c82e597579d31e910fce3366afd875ee65dcba7f707" }
   ]
 }
