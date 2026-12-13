@@ -1,21 +1,21 @@
 {
-  "version": "5.3.1",
+  "version": "5.3.2",
   "mandatory": false,
-  "reason": "5.3.1: task-level admin option, nested subagents (depth 2), starter template with oc/nightly, and the Claude account handout",
+  "reason": "5.3.2: the app keeps no private paths of the owner; the shared folder is a per-user setting (root.txt)",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.3.1",
+      "version": "5.3.2",
       "size": 372736,
-      "sha1": "732affb122c83e073ab1bebdaa4b3c8e3dc493f3",
-      "sha256": "0c461c54ed6a2723193b144a0b8aa1634a030ec20b1cf43f6666a27c966a8b15"
+      "sha1": "4a89c24249ca0105954ef51fc8c06dc8ece2716f",
+      "sha256": "f091c125fdf1fd15ed572e9c160826c57877170ec9775040b9c721694e2aa51a"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.3.1",
+      "version": "5.3.2",
       "size": 568832,
-      "sha1": "ee923677bb6b07f81fcc6b5eb755a490be58ae6f",
-      "sha256": "9ab1d9fcf6d557a2acc0fa9aad3828e5acf4178dd44a46fdd1567bfd2a1c7cdb"
+      "sha1": "c561284743890de419bd53cb34bbcee9bd1e47c0",
+      "sha256": "6378f11cc6f87557f2eef01622bf894992fd709bbae796b64c89090d9f5a5602"
     },
     {
       "name": "Modpacks.exe",
