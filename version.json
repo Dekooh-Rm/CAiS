@@ -1,21 +1,21 @@
 {
-  "version": "5.2.0",
+  "version": "5.3.1",
   "mandatory": false,
-  "reason": "5.2.0: the nightly loop keeps a resumable journal, a local-LLM watchdog watches it, and a setup check installs what nightly needs",
+  "reason": "5.3.1: task-level admin option, nested subagents (depth 2), starter template with oc/nightly, and the Claude account handout",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.2.0",
-      "size": 367104,
-      "sha1": "bf73f2a10adcc1a54205f977e98cc087f86d60f9",
-      "sha256": "27e56c34ea1c254d4cc6efa4e1c7ef87bca3c2ee515cb96801923659929bb374"
+      "version": "5.3.1",
+      "size": 372736,
+      "sha1": "732affb122c83e073ab1bebdaa4b3c8e3dc493f3",
+      "sha256": "0c461c54ed6a2723193b144a0b8aa1634a030ec20b1cf43f6666a27c966a8b15"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.2.0",
-      "size": 563200,
-      "sha1": "765fd9bd66c87c128ed9e7c0d2045c7d96ef4a35",
-      "sha256": "c75410464027fe4bfe4d7ff712a0b67a2cd6496c9edbe5dc33efbf1372149611"
+      "version": "5.3.1",
+      "size": 568832,
+      "sha1": "ee923677bb6b07f81fcc6b5eb755a490be58ae6f",
+      "sha256": "9ab1d9fcf6d557a2acc0fa9aad3828e5acf4178dd44a46fdd1567bfd2a1c7cdb"
     },
     {
       "name": "Modpacks.exe",
