@@ -1,21 +1,21 @@
 {
-  "version": "5.4.2",
+  "version": "5.4.3",
   "mandatory": false,
-  "reason": "5.4.2: CAiS Tools starts Ollama and FreeLLMAPI itself when they are down, and the free-pool limit switches the night's default route to freellmapi/auto once instead of ending the night",
+  "reason": "5.4.3: nightly fixes - oc logs kept on a stop/cap, a 10-minute cap on the Night prompt, the stage-skip signature ignores the pipeline's own reports, the watchdog stops repeating itself, and Check setup/nightly start the OpenCode desktop too",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.4.2",
-      "size": 384000,
-      "sha1": "db81daf142e4494984ccdea7f66c8af4d0bc372c",
-      "sha256": "e63bf702a19715fe8ee6c18bc3a74dfec4a18f1119cd567ab247b51331649373"
+      "version": "5.4.3",
+      "size": 385536,
+      "sha1": "d1d451cc5b1a56ffe0f2c5769c05004371ef3839",
+      "sha256": "9d6dcc5b4ca50e7aa075adf2f3fa5a5d35a0f1c91b6ebb14a9d2a15ce410aee7"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.4.2",
-      "size": 580096,
-      "sha1": "3178e3a7209cd31bbd4ec825203320a1625b4e0c",
-      "sha256": "311bb6c27213015a22c90cf52fd95e873682107eb35e62a821d93e73565fc04b"
+      "version": "5.4.3",
+      "size": 581632,
+      "sha1": "c4ea6394446f4eeadc3873c89a55cac36bdfca71",
+      "sha256": "1cf0ff2fab67cdf5e49fc19d26e804cda722ff7aa19c67f29e84ea8f5df8d725"
     },
     {
       "name": "Modpacks.exe",
