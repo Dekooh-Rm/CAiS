@@ -1,21 +1,21 @@
 {
-  "version": "5.0.11",
+  "version": "5.0.12",
   "mandatory": false,
-  "reason": "5.0.11: the Gate window gets an Orchestrator (guarded preset tasks and app buttons) next to Apply changes",
+  "reason": "5.0.12: Gate fixes - instant view switch, Pause stop key, Calculator window, stored orchestrator log, themed scrollbars",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.0.11",
-      "size": 343040,
-      "sha1": "706e0e5735cb4d74a998b5c4787defb4f7ee26dc",
-      "sha256": "7a200a0cfa1fed3a4481434f6ac54e3610369025770193b0759f68d2a057d800"
+      "version": "5.0.12",
+      "size": 344064,
+      "sha1": "3ae807f14d1ca3ac787c52af4b1fe19d3919aa89",
+      "sha256": "8a6a1103c257e743c7aabf5505fb44996237dd8416547ca5fb99951e2e6f7314"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.0.11",
-      "size": 539136,
-      "sha1": "0f5cb3a1534f64b7cc7bc84d659150c0123907da",
-      "sha256": "718f45c1c52312ad7fb23b850fa557bb37e94ee36c316c4f8b4256b519616ce9"
+      "version": "5.0.12",
+      "size": 540160,
+      "sha1": "ad118c24394ff5955c69bb4ad543ab068fb3e663",
+      "sha256": "daf3fce4febb5a0d57fc6a91868486df99bed8a4e3a74b942767fcdfa41c5664"
     },
     {
       "name": "Modpacks.exe",
