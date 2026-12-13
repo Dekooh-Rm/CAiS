@@ -1,21 +1,21 @@
 {
-  "version": "5.3.5",
+  "version": "5.4.0",
   "mandatory": false,
-  "reason": "5.3.5: the nightly hours clamp to 1-12, and the Gate is separated into clear sections so a click is never ambiguous",
+  "reason": "5.4.0: prompt-first nightly - an optional Night prompt steers it, empty means Upgrade the workspace",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.3.5",
-      "size": 379392,
-      "sha1": "47b8de339ccafc45f56dc6d875fa60b7e16be06d",
-      "sha256": "c2b51ccc0687ddaa6130863fbb725989665abe50725adf68b81782b168ad087b"
+      "version": "5.4.0",
+      "size": 381952,
+      "sha1": "22c5925c49c851d8441b1ed58b1645e241032cf5",
+      "sha256": "4bd8e77adcd42e06500593e19eb550be9f02ce03b2635fb0b80c54f03e17fdac"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.3.5",
-      "size": 575488,
-      "sha1": "9bfe63ea1d512df4d2299dce4e4d4d32d719f7f5",
-      "sha256": "354dcb5514da7d39ccc110e20b55886a1f4b6bb894372c43ed1af7346397601a"
+      "version": "5.4.0",
+      "size": 578048,
+      "sha1": "e8dfc43805fdd05cc99d350bad07793692a8b192",
+      "sha256": "4be3a4c21ec28395eb0e36912d4a0d3211ba5e9968b285bee724f23a35e807b7"
     },
     {
       "name": "Modpacks.exe",
