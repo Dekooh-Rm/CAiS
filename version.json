@@ -1,21 +1,21 @@
 {
-  "version": "5.4.1",
+  "version": "5.4.2",
   "mandatory": false,
-  "reason": "5.4.1: one prompt box (the Night prompt also drafts tasks) and dark themed scrollbars everywhere in the Orchestrator",
+  "reason": "5.4.2: CAiS Tools starts Ollama and FreeLLMAPI itself when they are down, and the free-pool limit switches the night's default route to freellmapi/auto once instead of ending the night",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.4.1",
-      "size": 381952,
-      "sha1": "ba7bdf31c6e02cab8ef99a7abf064e162e94a3d9",
-      "sha256": "5250c3d4ca8752e298cf84b08ec595f1397b335e9741ae2c7fc7d8cc129eb8a3"
+      "version": "5.4.2",
+      "size": 384000,
+      "sha1": "db81daf142e4494984ccdea7f66c8af4d0bc372c",
+      "sha256": "e63bf702a19715fe8ee6c18bc3a74dfec4a18f1119cd567ab247b51331649373"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.4.1",
-      "size": 578048,
-      "sha1": "e8175ce9ffca98eed4faadb6917b659f2f8f2efe",
-      "sha256": "7414f658e166f7689d438805a4b64ca9ad7c633ad8166e7be7678d6d36d7963f"
+      "version": "5.4.2",
+      "size": 580096,
+      "sha1": "3178e3a7209cd31bbd4ec825203320a1625b4e0c",
+      "sha256": "311bb6c27213015a22c90cf52fd95e873682107eb35e62a821d93e73565fc04b"
     },
     {
       "name": "Modpacks.exe",
