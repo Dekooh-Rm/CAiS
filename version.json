@@ -1,21 +1,21 @@
 {
-  "version": "5.3.3",
+  "version": "5.3.4",
   "mandatory": false,
-  "reason": "5.3.3: paste a prompt in the Orchestrator and the local model drafts the new tasks.txt (Apply keeps a backup and warns when tasks would be dropped)",
+  "reason": "5.3.4: first-night hardening - a free-model limit ends the night cleanly, stages skip when their inputs did not change, and the watchdog flags a stale journal",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.3.3",
-      "size": 377344,
-      "sha1": "99c01f4d998b880f56770e37b0af5d9031bdc4db",
-      "sha256": "95afca91dda1c12fba5ce8bdf63bfc59d2c7d5d1ac57e114ba5c51370f1c46cb"
+      "version": "5.3.4",
+      "size": 378880,
+      "sha1": "0f6a525aca7dc721c3932c0b92cbe1beec1f4584",
+      "sha256": "b48904ae0b34a8db9ed11bdef3d2c18926a1a2521597f6abb89a16b516249535"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.3.3",
-      "size": 573440,
-      "sha1": "add8825dd7d3d7d7b66701ef24b306ca43ec3053",
-      "sha256": "d00ab2004b1e2a164fae765bfd77addeee31474d0df8eab712590e8f7049e56f"
+      "version": "5.3.4",
+      "size": 574976,
+      "sha1": "f99900b8e5d270c83a5d4ee42019016b8e4b16f3",
+      "sha256": "1802f16024d61d01be443d6107397572d9117140b78183dcd84d7dce2835860b"
     },
     {
       "name": "Modpacks.exe",
