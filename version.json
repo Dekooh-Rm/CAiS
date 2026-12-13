@@ -1,21 +1,21 @@
 {
-  "version": "5.3.2",
+  "version": "5.3.3",
   "mandatory": false,
-  "reason": "5.3.2: the app keeps no private paths of the owner; the shared folder is a per-user setting (root.txt)",
+  "reason": "5.3.3: paste a prompt in the Orchestrator and the local model drafts the new tasks.txt (Apply keeps a backup and warns when tasks would be dropped)",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.3.2",
-      "size": 372736,
-      "sha1": "4a89c24249ca0105954ef51fc8c06dc8ece2716f",
-      "sha256": "f091c125fdf1fd15ed572e9c160826c57877170ec9775040b9c721694e2aa51a"
+      "version": "5.3.3",
+      "size": 377344,
+      "sha1": "99c01f4d998b880f56770e37b0af5d9031bdc4db",
+      "sha256": "95afca91dda1c12fba5ce8bdf63bfc59d2c7d5d1ac57e114ba5c51370f1c46cb"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.3.2",
-      "size": 568832,
-      "sha1": "c561284743890de419bd53cb34bbcee9bd1e47c0",
-      "sha256": "6378f11cc6f87557f2eef01622bf894992fd709bbae796b64c89090d9f5a5602"
+      "version": "5.3.3",
+      "size": 573440,
+      "sha1": "add8825dd7d3d7d7b66701ef24b306ca43ec3053",
+      "sha256": "d00ab2004b1e2a164fae765bfd77addeee31474d0df8eab712590e8f7049e56f"
     },
     {
       "name": "Modpacks.exe",
