@@ -1,21 +1,21 @@
 {
-  "version": "5.3.4",
+  "version": "5.3.5",
   "mandatory": false,
-  "reason": "5.3.4: first-night hardening - a free-model limit ends the night cleanly, stages skip when their inputs did not change, and the watchdog flags a stale journal",
+  "reason": "5.3.5: the nightly hours clamp to 1-12, and the Gate is separated into clear sections so a click is never ambiguous",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.3.4",
-      "size": 378880,
-      "sha1": "0f6a525aca7dc721c3932c0b92cbe1beec1f4584",
-      "sha256": "b48904ae0b34a8db9ed11bdef3d2c18926a1a2521597f6abb89a16b516249535"
+      "version": "5.3.5",
+      "size": 379392,
+      "sha1": "47b8de339ccafc45f56dc6d875fa60b7e16be06d",
+      "sha256": "c2b51ccc0687ddaa6130863fbb725989665abe50725adf68b81782b168ad087b"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.3.4",
-      "size": 574976,
-      "sha1": "f99900b8e5d270c83a5d4ee42019016b8e4b16f3",
-      "sha256": "1802f16024d61d01be443d6107397572d9117140b78183dcd84d7dce2835860b"
+      "version": "5.3.5",
+      "size": 575488,
+      "sha1": "9bfe63ea1d512df4d2299dce4e4d4d32d719f7f5",
+      "sha256": "354dcb5514da7d39ccc110e20b55886a1f4b6bb894372c43ed1af7346397601a"
     },
     {
       "name": "Modpacks.exe",
