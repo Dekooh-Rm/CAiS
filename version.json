@@ -1,21 +1,21 @@
 {
-  "version": "5.4.3",
+  "version": "5.4.4",
   "mandatory": false,
-  "reason": "5.4.3: nightly fixes - oc logs kept on a stop/cap, a 10-minute cap on the Night prompt, the stage-skip signature ignores the pipeline's own reports, the watchdog stops repeating itself, and Check setup/nightly start the OpenCode desktop too",
+  "reason": "5.4.4: repeating tasks (every: N) so the model inventory rechecks the routes every 2 rounds, a wind-down before the end of a night, and a measured block appended to the morning file",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.4.3",
-      "size": 385536,
-      "sha1": "d1d451cc5b1a56ffe0f2c5769c05004371ef3839",
-      "sha256": "9d6dcc5b4ca50e7aa075adf2f3fa5a5d35a0f1c91b6ebb14a9d2a15ce410aee7"
+      "version": "5.4.4",
+      "size": 386048,
+      "sha1": "bd0e416f6afb29b9ae4ac9aede20f98e1c5f46e6",
+      "sha256": "a364c3291ed3ef186b1a47c8f64844d0d5735c0ea2c213e2be87ae4fabde410e"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.4.3",
-      "size": 581632,
-      "sha1": "c4ea6394446f4eeadc3873c89a55cac36bdfca71",
-      "sha256": "1cf0ff2fab67cdf5e49fc19d26e804cda722ff7aa19c67f29e84ea8f5df8d725"
+      "version": "5.4.4",
+      "size": 582144,
+      "sha1": "2ebf2a6e2af32237740f5dc01e5d1f788895f87d",
+      "sha256": "c366b16bf295e9646a59d2e240b732b9100faa5b7e0accbf669423b2fec882b5"
     },
     {
       "name": "Modpacks.exe",
