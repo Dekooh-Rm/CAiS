@@ -1,21 +1,21 @@
 {
-  "version": "5.4.0",
+  "version": "5.4.1",
   "mandatory": false,
-  "reason": "5.4.0: prompt-first nightly - an optional Night prompt steers it, empty means Upgrade the workspace",
+  "reason": "5.4.1: one prompt box (the Night prompt also drafts tasks) and dark themed scrollbars everywhere in the Orchestrator",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.4.0",
+      "version": "5.4.1",
       "size": 381952,
-      "sha1": "22c5925c49c851d8441b1ed58b1645e241032cf5",
-      "sha256": "4bd8e77adcd42e06500593e19eb550be9f02ce03b2635fb0b80c54f03e17fdac"
+      "sha1": "ba7bdf31c6e02cab8ef99a7abf064e162e94a3d9",
+      "sha256": "5250c3d4ca8752e298cf84b08ec595f1397b335e9741ae2c7fc7d8cc129eb8a3"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.4.0",
+      "version": "5.4.1",
       "size": 578048,
-      "sha1": "e8dfc43805fdd05cc99d350bad07793692a8b192",
-      "sha256": "4be3a4c21ec28395eb0e36912d4a0d3211ba5e9968b285bee724f23a35e807b7"
+      "sha1": "e8175ce9ffca98eed4faadb6917b659f2f8f2efe",
+      "sha256": "7414f658e166f7689d438805a4b64ca9ad7c633ad8166e7be7678d6d36d7963f"
     },
     {
       "name": "Modpacks.exe",
