@@ -1,21 +1,21 @@
 {
-  "version": "5.0.12",
+  "version": "5.1.0",
   "mandatory": false,
-  "reason": "5.0.12: Gate fixes - instant view switch, Pause stop key, Calculator window, stored orchestrator log, themed scrollbars",
+  "reason": "5.1.0: the Gate window's nightly mode is hardened - bounded runs, tree-kill stop, structured outcomes, full session logs, a publish gate that checks the real artifact, and permission-scoped nightly agents",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.0.12",
-      "size": 344064,
-      "sha1": "3ae807f14d1ca3ac787c52af4b1fe19d3919aa89",
-      "sha256": "8a6a1103c257e743c7aabf5505fb44996237dd8416547ca5fb99951e2e6f7314"
+      "version": "5.1.0",
+      "size": 357888,
+      "sha1": "cb7375fe76d78c9a4a6d6f57bd797bd7a3ab28d2",
+      "sha256": "6ce29c4b69844d90f664e80fd1f743159f3fd3ec624da752bdfbfeef3a301816"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.0.12",
-      "size": 540160,
-      "sha1": "ad118c24394ff5955c69bb4ad543ab068fb3e663",
-      "sha256": "daf3fce4febb5a0d57fc6a91868486df99bed8a4e3a74b942767fcdfa41c5664"
+      "version": "5.1.0",
+      "size": 553984,
+      "sha1": "85d83074c73e47cfae8a58454ca2c8d378d00ab3",
+      "sha256": "27d997e5a80d28baea7c31f9aafbb60fae5fbd41d68692a9458f101ca179263a"
     },
     {
       "name": "Modpacks.exe",
