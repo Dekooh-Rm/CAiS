@@ -1,21 +1,21 @@
 {
-  "version": "5.1.0",
+  "version": "5.2.0",
   "mandatory": false,
-  "reason": "5.1.0: the Gate window's nightly mode is hardened - bounded runs, tree-kill stop, structured outcomes, full session logs, a publish gate that checks the real artifact, and permission-scoped nightly agents",
+  "reason": "5.2.0: the nightly loop keeps a resumable journal, a local-LLM watchdog watches it, and a setup check installs what nightly needs",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.1.0",
-      "size": 357888,
-      "sha1": "cb7375fe76d78c9a4a6d6f57bd797bd7a3ab28d2",
-      "sha256": "6ce29c4b69844d90f664e80fd1f743159f3fd3ec624da752bdfbfeef3a301816"
+      "version": "5.2.0",
+      "size": 367104,
+      "sha1": "bf73f2a10adcc1a54205f977e98cc087f86d60f9",
+      "sha256": "27e56c34ea1c254d4cc6efa4e1c7ef87bca3c2ee515cb96801923659929bb374"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.1.0",
-      "size": 553984,
-      "sha1": "85d83074c73e47cfae8a58454ca2c8d378d00ab3",
-      "sha256": "27d997e5a80d28baea7c31f9aafbb60fae5fbd41d68692a9458f101ca179263a"
+      "version": "5.2.0",
+      "size": 563200,
+      "sha1": "765fd9bd66c87c128ed9e7c0d2045c7d96ef4a35",
+      "sha256": "c75410464027fe4bfe4d7ff712a0b67a2cd6496c9edbe5dc33efbf1372149611"
     },
     {
       "name": "Modpacks.exe",
