@@ -1,21 +1,21 @@
 {
-  "version": "5.5.0",
+  "version": "5.5.1",
   "mandatory": false,
-  "reason": "5.5.0: the Orchestrator tab is rebuilt as separate section cards (Tasks, Preset apps, Run, Night prompt, Draft, Log), the task list shows several rows and scales with DPI, the preset apps wrap without a default scrollbar, the Log collapses, text boxes drop their selection on focus loss, and the hours box snaps to 1-12 while typing",
+  "reason": "5.5.1: the Gate UI review - elastic task list, bounded log with splitter, More tools fold, regrouped run controls, one button hierarchy, apply-view gating and footer, hub polish, accessible roles and mnemonic keys",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.5.0",
-      "size": 430592,
-      "sha1": "0a0821dd2cbffedfbcb7d3f5ec2b6d88ca7ac7bd",
-      "sha256": "37baaf8f2294e22fdd6c705b40868032f586a509a2e8b5d8ed1c61da48e38979"
+      "version": "5.5.1",
+      "size": 440832,
+      "sha1": "123f0c44312b2577ced36c2fa67c1b9d13246fdf",
+      "sha256": "aa1de415f199311f8f76587b1eabcb105f34e1df7e61412532f5f93afe211665"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.5.0",
-      "size": 626688,
-      "sha1": "db7cd012f172c8171770df4f08b33cb20db78cab",
-      "sha256": "4cb352fb99ff5dd9bb44c959147906b092c3d2122b5919665c2ef8529b3f8498"
+      "version": "5.5.1",
+      "size": 637440,
+      "sha1": "72ce849cdf88ceaf2f4b1786519d32309b75d2a9",
+      "sha256": "63c9b67ad75785e955ff94d1ce3fe65214bc7fbac9626863dfc98c465857f501"
     },
     {
       "name": "Modpacks.exe",
