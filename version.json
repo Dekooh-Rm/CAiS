@@ -1,21 +1,21 @@
 {
-  "version": "6.0.1",
+  "version": "6.1.0",
   "mandatory": false,
-  "reason": "6.0.1: bug-fixing and cleanup from 6.0.0 - Field surface lift 1.52:1, disabled text 3.13:1, a separate hover token for --cya (Focus stays --foc), all contrast bands re-asserted (396/0)",
+  "reason": "6.1.0: the round-R design pass - consistent focus/hover/disabled states, motion and sound settings, keyboard and screen-reader paths, spacing on the 4/8/12/16/24 grid, and 60 new self-test checks (456/0)",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.0.1",
-      "size": 470016,
-      "sha1": "7a88e8f00afa3578f3067da2eb47aebae936d1e8",
-      "sha256": "1cd984a6361d48a74782b63529ab042cc5327ad2b20a8c3c98ddb4deb1e32951"
+      "version": "6.1.0",
+      "size": 483840,
+      "sha1": "ad46e490053f2332898d847c60a10be25e2f4e3f",
+      "sha256": "40f1ae1457ee777098d87ced52de9f21259cd8901ca802d12c3ed8ceae0ee71c"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.0.1",
-      "size": 674816,
-      "sha1": "670b2de50bb4254c620792ad9989f33fe71c89c7",
-      "sha256": "c2f9d93b1d4046ef15d7cd753ad895ccd723dd352b795ada1cb960982609373f"
+      "version": "6.1.0",
+      "size": 690176,
+      "sha1": "b8e5080ade1a1286441663c2db3a670d840b2a60",
+      "sha256": "29f375bea057cabc6a52e3fcd93b0b49f64f4a44a5e59338279478c86e9cd386"
     },
     {
       "name": "Modpacks.exe",
