@@ -1,21 +1,21 @@
 {
-  "version": "5.4.5",
+  "version": "5.4.6",
   "mandatory": false,
-  "reason": "5.4.5: a running task keeps the PC awake (a hibernation stretched a 45-minute cap to 1001 minutes), the output pipe is drained with a bound after the child exits, cap= sets a per-step cap, and the nightly summary counts every skip",
+  "reason": "5.4.6: Gate review fixes - engine safety (read-back after swap, honest messages, enforced hashes, CSS loss check), time control (awake-time cap, clock-jump detection, Job Object kill, bounded wait), round deadlines and night-state resume, honest counters, hub tab order, diagnostics redaction and log rotation",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.4.5",
-      "size": 387072,
-      "sha1": "e12829d0649a5f1e5719aeef261114a69bc164e2",
-      "sha256": "18ab68927713bd76de121327a497d93252073fae74a11d4725d0613989329d3c"
+      "version": "5.4.6",
+      "size": 424960,
+      "sha1": "edc68009b90b29412fdc1c884ba5fce1b2228a1d",
+      "sha256": "28bd322de2a11f4a154c520d5c7281810102b42f8a94bcf98695d12250df4982"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.4.5",
-      "size": 583168,
-      "sha1": "b409635e9130a81dd8a94baeab68982be8739ba1",
-      "sha256": "d0667880c2aa314e441cd49d7d446a5187ad20a9063df730dcd2544e3b732360"
+      "version": "5.4.6",
+      "size": 621056,
+      "sha1": "a53269395859507246a311da23c100e9d73b2cb1",
+      "sha256": "4be4cc0c8bdcb7dc4932f5ff9cb093c889ddb45e604bc85078cb406af8991dad"
     },
     {
       "name": "Modpacks.exe",
