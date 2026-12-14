@@ -1,21 +1,21 @@
 {
-  "version": "5.4.8",
+  "version": "5.5.0",
   "mandatory": false,
-  "reason": "5.4.8: the Orchestrator task list is drawn in the app's own colours (no more system blue-on-white), its height follows the DPI setting and it shows a hint when empty",
+  "reason": "5.5.0: the Orchestrator tab is rebuilt as separate section cards (Tasks, Preset apps, Run, Night prompt, Draft, Log), the task list shows several rows and scales with DPI, the preset apps wrap without a default scrollbar, the Log collapses, text boxes drop their selection on focus loss, and the hours box snaps to 1-12 while typing",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.4.8",
-      "size": 427520,
-      "sha1": "ad3900f0356a5c6103eb0d3e57899fa28bb14759",
-      "sha256": "34d899cce32fb830c09a5017089c3935cd3838e4ab6e3f21d12e4a0ad999595a"
+      "version": "5.5.0",
+      "size": 430592,
+      "sha1": "0a0821dd2cbffedfbcb7d3f5ec2b6d88ca7ac7bd",
+      "sha256": "37baaf8f2294e22fdd6c705b40868032f586a509a2e8b5d8ed1c61da48e38979"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.4.8",
-      "size": 623616,
-      "sha1": "c625b955c96aba2258e002a29ab49a1c832ffceb",
-      "sha256": "1abefcb30fa80c308cdafc7c8cb93228e9c036453255de6e647091ab9553bcce"
+      "version": "5.5.0",
+      "size": 626688,
+      "sha1": "db7cd012f172c8171770df4f08b33cb20db78cab",
+      "sha256": "4cb352fb99ff5dd9bb44c959147906b092c3d2122b5919665c2ef8529b3f8498"
     },
     {
       "name": "Modpacks.exe",
