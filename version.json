@@ -1,21 +1,21 @@
 {
-  "version": "5.4.4",
+  "version": "5.4.5",
   "mandatory": false,
-  "reason": "5.4.4: repeating tasks (every: N) so the model inventory rechecks the routes every 2 rounds, a wind-down before the end of a night, and a measured block appended to the morning file",
+  "reason": "5.4.5: a running task keeps the PC awake (a hibernation stretched a 45-minute cap to 1001 minutes), the output pipe is drained with a bound after the child exits, cap= sets a per-step cap, and the nightly summary counts every skip",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.4.4",
-      "size": 386048,
-      "sha1": "bd0e416f6afb29b9ae4ac9aede20f98e1c5f46e6",
-      "sha256": "a364c3291ed3ef186b1a47c8f64844d0d5735c0ea2c213e2be87ae4fabde410e"
+      "version": "5.4.5",
+      "size": 387072,
+      "sha1": "e12829d0649a5f1e5719aeef261114a69bc164e2",
+      "sha256": "18ab68927713bd76de121327a497d93252073fae74a11d4725d0613989329d3c"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.4.4",
-      "size": 582144,
-      "sha1": "2ebf2a6e2af32237740f5dc01e5d1f788895f87d",
-      "sha256": "c366b16bf295e9646a59d2e240b732b9100faa5b7e0accbf669423b2fec882b5"
+      "version": "5.4.5",
+      "size": 583168,
+      "sha1": "b409635e9130a81dd8a94baeab68982be8739ba1",
+      "sha256": "d0667880c2aa314e441cd49d7d446a5187ad20a9063df730dcd2544e3b732360"
     },
     {
       "name": "Modpacks.exe",
