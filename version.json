@@ -1,21 +1,21 @@
 {
-  "version": "5.4.6",
+  "version": "5.4.7",
   "mandatory": false,
-  "reason": "5.4.6: Gate review fixes - engine safety (read-back after swap, honest messages, enforced hashes, CSS loss check), time control (awake-time cap, clock-jump detection, Job Object kill, bounded wait), round deadlines and night-state resume, honest counters, hub tab order, diagnostics redaction and log rotation",
+  "reason": "5.4.7: last tasks run once after the round loop (deterministic wind-down archive) and the wind-down window starts at min(60, hours*15) minutes left - 45m on a 1h night, 11h on 12h",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.4.6",
-      "size": 424960,
-      "sha1": "edc68009b90b29412fdc1c884ba5fce1b2228a1d",
-      "sha256": "28bd322de2a11f4a154c520d5c7281810102b42f8a94bcf98695d12250df4982"
+      "version": "5.4.7",
+      "size": 426496,
+      "sha1": "a2afc0d8d6d7a000e574c37520632591ad4613f6",
+      "sha256": "d40ff6383a8afbb8aefaf9b0d68f5d88e0495e48e9947d725ed0ab768a4cfb2a"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.4.6",
-      "size": 621056,
-      "sha1": "a53269395859507246a311da23c100e9d73b2cb1",
-      "sha256": "4be4cc0c8bdcb7dc4932f5ff9cb093c889ddb45e604bc85078cb406af8991dad"
+      "version": "5.4.7",
+      "size": 622592,
+      "sha1": "409a14b75bae95797e4b4c8e03387d91bf5b5b9f",
+      "sha256": "59df2a4854557bd46d37a0c567918b98a8ebaf4232df98f0b4828672c8b655e5"
     },
     {
       "name": "Modpacks.exe",
