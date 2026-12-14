@@ -1,21 +1,21 @@
 {
-  "version": "5.5.2",
+  "version": "6.0.0",
   "mandatory": false,
-  "reason": "5.5.2: one design language - site colour tokens in CaisUi with a token-parity selftest, AA contrast (8.32:1 primary label, 3.50:1 input border), one focus treatment, visible Orchestrator status line, one primary per view, shared CaisUi.cs linked into Modpacks' build, Modpacks Updating window rebuilt with accessible names, unified DESIGN-SYSTEM.md",
+  "reason": "6.0.0: the accumulated design and reliability work - Gate UI rebuild (section cards, elastic list, bounded log), engine safety (read-back, enforced hashes, CSS loss check), time control (awake cap, clock-jump detection, Job Object), round deadlines and night-state resume, honest counters, hub polish, accessible roles and mnemonics, opt-in animation and sound, softened contrast with ceiling tests, shared design system",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.5.2",
-      "size": 446976,
-      "sha1": "30b3fe53202222e170a0b0f0eabbeed9fd18f27d",
-      "sha256": "6e89e46afa1be06ad882e2af49f8722f87bfae8e53b3bb01536ce64c2caab8ba"
+      "version": "6.0.0",
+      "size": 469504,
+      "sha1": "3e1a7ea9202f5f10439049875bf10c88ffe7f7ee",
+      "sha256": "e8d82ff23171537254446489b2aa3a9daeb237ed1eeb772c95d40cd96e3fc9bf"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.5.2",
-      "size": 644608,
-      "sha1": "35d5be2380851f8b96e19bd0b179964b10bfcf52",
-      "sha256": "7a36f5e75ceeec0d494941d62a175901ece1185e5361aeafe2daa6b6f88f06a1"
+      "version": "6.0.0",
+      "size": 674304,
+      "sha1": "21671d3e72ca2c55088c1d3a841532ddd68169f8",
+      "sha256": "04ad86f99fb8fdcb9a9c181ddadb273a25cb62b9251032c2ee71c7dd6171e636"
     },
     {
       "name": "Modpacks.exe",
