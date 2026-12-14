@@ -1,21 +1,21 @@
 {
-  "version": "5.5.1",
+  "version": "5.5.2",
   "mandatory": false,
-  "reason": "5.5.1: the Gate UI review - elastic task list, bounded log with splitter, More tools fold, regrouped run controls, one button hierarchy, apply-view gating and footer, hub polish, accessible roles and mnemonic keys",
+  "reason": "5.5.2: one design language - site colour tokens in CaisUi with a token-parity selftest, AA contrast (8.32:1 primary label, 3.50:1 input border), one focus treatment, visible Orchestrator status line, one primary per view, shared CaisUi.cs linked into Modpacks' build, Modpacks Updating window rebuilt with accessible names, unified DESIGN-SYSTEM.md",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "5.5.1",
-      "size": 440832,
-      "sha1": "123f0c44312b2577ced36c2fa67c1b9d13246fdf",
-      "sha256": "aa1de415f199311f8f76587b1eabcb105f34e1df7e61412532f5f93afe211665"
+      "version": "5.5.2",
+      "size": 446976,
+      "sha1": "30b3fe53202222e170a0b0f0eabbeed9fd18f27d",
+      "sha256": "6e89e46afa1be06ad882e2af49f8722f87bfae8e53b3bb01536ce64c2caab8ba"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "5.5.1",
-      "size": 637440,
-      "sha1": "72ce849cdf88ceaf2f4b1786519d32309b75d2a9",
-      "sha256": "63c9b67ad75785e955ff94d1ce3fe65214bc7fbac9626863dfc98c465857f501"
+      "version": "5.5.2",
+      "size": 644608,
+      "sha1": "35d5be2380851f8b96e19bd0b179964b10bfcf52",
+      "sha256": "7a36f5e75ceeec0d494941d62a175901ece1185e5361aeafe2daa6b6f88f06a1"
     },
     {
       "name": "Modpacks.exe",
