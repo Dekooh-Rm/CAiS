@@ -1,21 +1,21 @@
 {
-  "version": "6.0.0",
+  "version": "6.0.1",
   "mandatory": false,
-  "reason": "6.0.0: the accumulated design and reliability work - Gate UI rebuild (section cards, elastic list, bounded log), engine safety (read-back, enforced hashes, CSS loss check), time control (awake cap, clock-jump detection, Job Object), round deadlines and night-state resume, honest counters, hub polish, accessible roles and mnemonics, opt-in animation and sound, softened contrast with ceiling tests, shared design system",
+  "reason": "6.0.1: bug-fixing and cleanup from 6.0.0 - Field surface lift 1.52:1, disabled text 3.13:1, a separate hover token for --cya (Focus stays --foc), all contrast bands re-asserted (396/0)",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.0.0",
-      "size": 469504,
-      "sha1": "3e1a7ea9202f5f10439049875bf10c88ffe7f7ee",
-      "sha256": "e8d82ff23171537254446489b2aa3a9daeb237ed1eeb772c95d40cd96e3fc9bf"
+      "version": "6.0.1",
+      "size": 470016,
+      "sha1": "7a88e8f00afa3578f3067da2eb47aebae936d1e8",
+      "sha256": "1cd984a6361d48a74782b63529ab042cc5327ad2b20a8c3c98ddb4deb1e32951"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.0.0",
-      "size": 674304,
-      "sha1": "21671d3e72ca2c55088c1d3a841532ddd68169f8",
-      "sha256": "04ad86f99fb8fdcb9a9c181ddadb273a25cb62b9251032c2ee71c7dd6171e636"
+      "version": "6.0.1",
+      "size": 674816,
+      "sha1": "670b2de50bb4254c620792ad9989f33fe71c89c7",
+      "sha256": "c2f9d93b1d4046ef15d7cd753ad895ccd723dd352b795ada1cb960982609373f"
     },
     {
       "name": "Modpacks.exe",
