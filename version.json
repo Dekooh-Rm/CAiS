@@ -1,21 +1,21 @@
 {
-  "version": "6.1.0",
+  "version": "6.1.1",
   "mandatory": false,
-  "reason": "6.1.0: the round-R design pass - consistent focus/hover/disabled states, motion and sound settings, keyboard and screen-reader paths, spacing on the 4/8/12/16/24 grid, and 60 new self-test checks (456/0)",
+  "reason": "6.1.1: orchestrator hardening from the dr-1214 analysis - cap= parsed wherever it sits before ::, run --standalone with orphan checks, busy-session probe, last tasks survive a stop, watchdog follows the real cap (476/0 app, 30/0 setup)",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.1.0",
-      "size": 483840,
-      "sha1": "ad46e490053f2332898d847c60a10be25e2f4e3f",
-      "sha256": "40f1ae1457ee777098d87ced52de9f21259cd8901ca802d12c3ed8ceae0ee71c"
+      "version": "6.1.1",
+      "size": 499200,
+      "sha1": "cf773fac306ebb8b359eeb8168bcf43351b097fe",
+      "sha256": "cb5e90e0de88e0cf045886350270e1adaef83c40eb1920445c4c927be7162fcf"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.1.0",
-      "size": 690176,
-      "sha1": "b8e5080ade1a1286441663c2db3a670d840b2a60",
-      "sha256": "29f375bea057cabc6a52e3fcd93b0b49f64f4a44a5e59338279478c86e9cd386"
+      "version": "6.1.1",
+      "size": 705536,
+      "sha1": "6c1d68ba1a0a5b87a0f688971c23b2881423ac75",
+      "sha256": "484d0a4ad515b5f49c9f0514553f6d0dceae86576e10f3d2d1add28a5a98b3a6"
     },
     {
       "name": "Modpacks.exe",
