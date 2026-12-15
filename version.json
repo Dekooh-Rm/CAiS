@@ -1,28 +1,28 @@
 {
-  "version": "6.1.1",
+  "version": "6.1.2",
   "mandatory": false,
-  "reason": "6.1.1: orchestrator hardening from the dr-1214 analysis - cap= parsed wherever it sits before ::, run --standalone with orphan checks, busy-session probe, last tasks survive a stop, watchdog follows the real cap (476/0 app, 30/0 setup)",
+  "reason": "6.1.2: wave-2/3 fixes - Hub error dialog and update state machine, install mutex with crash recovery, journal v2 and crash-safe resume, watchdog lifetime, paint-loop fix, process hygiene, plus the real Modpacks.exe asset (the Modpacks update could never succeed before)",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.1.1",
-      "size": 499200,
-      "sha1": "cf773fac306ebb8b359eeb8168bcf43351b097fe",
-      "sha256": "cb5e90e0de88e0cf045886350270e1adaef83c40eb1920445c4c927be7162fcf"
+      "version": "6.1.2",
+      "size": 641536,
+      "sha1": "16ecdb717eef8b73c5ec088c9050227ad8740329",
+      "sha256": "8708359f61be85bf81c3aa5ac087b6ee45152ae8565cd53a28ccdffcf8377cbc"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.1.1",
-      "size": 705536,
-      "sha1": "6c1d68ba1a0a5b87a0f688971c23b2881423ac75",
-      "sha256": "484d0a4ad515b5f49c9f0514553f6d0dceae86576e10f3d2d1add28a5a98b3a6"
+      "version": "6.1.2",
+      "size": 853504,
+      "sha1": "53b881ad4caa1806f889f46506090f66b475f888",
+      "sha256": "ff31e2f2b95c1b3d2ae8e82237bab48a595ea57991e2729908b3b71020873e85"
     },
     {
       "name": "Modpacks.exe",
-      "version": "5.0.7",
-      "size": 441344,
-      "sha1": "0d4cfa3a8542c5d1d89057f239b088483ca4b865",
-      "sha256": "4c59574dec0d341823468c82e597579d31e910fce3366afd875ee65dcba7f707"
+      "version": "6.1.2",
+      "size": 446464,
+      "sha1": "967e3778350f2d54acc9480d24da2e10a38e8fc7",
+      "sha256": "b9b416eaed8b418ce5cd1979e44f5194a58bcdd8d8e1dc730f502f1bb4b4ca62"
     }
   ]
 }
