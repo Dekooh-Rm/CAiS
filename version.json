@@ -1,21 +1,21 @@
 {
-  "version": "6.2.0",
+  "version": "6.2.1",
   "mandatory": false,
-  "reason": "6.2.0: the wave-2/3/4 feature release - P0 data-loss fixes, journal v2 + heartbeat + quarantine-first watchdog, language preference + Translate, Continue card, lazy views, Modpacks run-C fixes, and the automation library; 919/0 app, 30/0 setup",
+  "reason": "CAiS Tools 6.2.1 release",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.2.0",
-      "size": 757760,
-      "sha1": "4ae39a9fde3091bc552d5bac31dc2be90d4927f0",
-      "sha256": "3c891af4c3376465a59150f025005eba4baa52dd7481cd215ee9bff5ee2ece98"
+      "version": "6.2.1",
+      "size": 758272,
+      "sha1": "3a934b6229fde796c9226e32f99032e531091ad6",
+      "sha256": "e8df007d873e3188c4d1868cdebf0c2b3a3ab51b1061abe996e77e95162d45be"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.2.0",
-      "size": 971776,
-      "sha1": "f7b200db74d063cccc90aa200785f49701e44729",
-      "sha256": "beacb02e0944f56035e0d5269860a36d0d90afeaca242901c92725c5d582d8ba"
+      "version": "6.2.1",
+      "size": 972288,
+      "sha1": "a035312f985ad92b1009ce3d3e09bc092230fa26",
+      "sha256": "5017d01508274d61d3e3364a4cf1e5ab5f12ca4f08d003593a754a84edfc50a8"
     },
     {
       "name": "Modpacks.exe",
