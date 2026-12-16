@@ -1,21 +1,21 @@
 {
-  "version": "6.2.1",
+  "version": "6.2.2",
   "mandatory": false,
-  "reason": "CAiS Tools 6.2.1 release",
+  "reason": "CAiS Tools 6.2.2 release",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.2.1",
-      "size": 758272,
-      "sha1": "3a934b6229fde796c9226e32f99032e531091ad6",
-      "sha256": "e8df007d873e3188c4d1868cdebf0c2b3a3ab51b1061abe996e77e95162d45be"
+      "version": "6.2.2",
+      "size": 772608,
+      "sha1": "4b8fc3b8128588717a34e3d03104718ce3622de7",
+      "sha256": "01dbd61c19adddb5114ce938392b03961a305caf9132f7f67d469b91b91e4b7a"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.2.1",
-      "size": 972288,
-      "sha1": "a035312f985ad92b1009ce3d3e09bc092230fa26",
-      "sha256": "5017d01508274d61d3e3364a4cf1e5ab5f12ca4f08d003593a754a84edfc50a8"
+      "version": "6.2.2",
+      "size": 986624,
+      "sha1": "9fc381c69ea35776d83c2d3ec67ff1588405cd59",
+      "sha256": "066352c2acf78efd270afae22b3a38c83a3e29c485217b70db07f04eba64d2dd"
     },
     {
       "name": "Modpacks.exe",
