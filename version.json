@@ -1,28 +1,28 @@
 {
-  "version": "6.2.2",
+  "version": "6.2.3",
   "mandatory": false,
-  "reason": "CAiS Tools 6.2.2 release",
+  "reason": "# CAiS Tools 6.2.3 ## New - **Clean up** button in the Hub: previews what can be freed (temp deploy folders, old logs, old installers, the OpenCode database) with safe defaults, a never-touch list and a vacuum that waits for OpenCode to close. - **Update bridge**: the updater now also accepts the legacy signature, so older installs (5.0.3-5.0.5) can update again once the rollout completes. 5.0.0 cannot update; install it from the setup once. ## Fixed - **Modpacks update**: the manifest now carries the real Modpacks.exe (it listed a stale 6.2.0 build), so \"Failed to install Modpacks.exe\" is gone. - **Modpacks updater**: rollback copies are only deleted when the target really is the new build; the update marker is written durably or the swap is refused; a cancelled update is honoured and reported as cancelled; the splash can no longer interrupt an open dialog; stale markers say \"try again\" instead of \"reinstall\". - **Modpacks selector**: New pack is validated before the dialog closes (no typed input lost), packs scan after the first paint, recovery is an in-window banner with Retry, message boxes are owned and queued, and a missing PowerShell falls back to the VBS installer. - **Desktop UI**: a press dragged off a pill no longer clicks; one Space/Enter is one click; hover/press no longer stick after disable, hide or capture loss; fonts follow per-monitor DPI (the PerMonitorV2 opt-in now ships with the installer); dialogs share one keyboard contract, with Danger roles that never take Enter. - **Logs**: every log sink is redacted; the diagnostics clipboard clears itself. ## Notes - One version per build: 6.2.3 is this build only. - The site (v30.3.11 line) ships separately with its own version.",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.2.2",
-      "size": 772608,
-      "sha1": "4b8fc3b8128588717a34e3d03104718ce3622de7",
-      "sha256": "01dbd61c19adddb5114ce938392b03961a305caf9132f7f67d469b91b91e4b7a"
+      "version": "6.2.3",
+      "size": 853504,
+      "sha1": "1e624ee9e34963c4383de00aab0cbe3d9fb51ff6",
+      "sha256": "495d051c648783ae73059c33bfcc9eb690724858539c9ca4219fd268448bc9a8"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.2.2",
-      "size": 986624,
-      "sha1": "9fc381c69ea35776d83c2d3ec67ff1588405cd59",
-      "sha256": "066352c2acf78efd270afae22b3a38c83a3e29c485217b70db07f04eba64d2dd"
+      "version": "6.2.3",
+      "size": 1079296,
+      "sha1": "fc823b746bfad482860a49f33e65cfc8f756d7b0",
+      "sha256": "86a35a172d078ddb601b9971d08903a9d8f625ab7a93984daebc3cbf9c9ea689"
     },
     {
       "name": "Modpacks.exe",
-      "version": "6.2.0",
-      "size": 488448,
-      "sha1": "19b9128b871ba8f47ae25dca97c611f8700628fd",
-      "sha256": "01dee6bf8a4ce608fac17ae101bc993882c4bdab406ce54225e136496178d29a"
+      "version": "6.2.3",
+      "size": 539648,
+      "sha1": "1289c0c0306e86eccae06359030cd6fd80bc090f",
+      "sha256": "d48e81542e3741f0abc91cd08af424de26edeac8e31eab313a4cc4df789fe61e"
     }
   ]
 }
