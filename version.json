@@ -1,28 +1,28 @@
 {
-  "version": "6.2.3",
+  "version": "6.2.4",
   "mandatory": false,
-  "reason": "# CAiS Tools 6.2.3 ## New - **Clean up** button in the Hub: previews what can be freed (temp deploy folders, old logs, old installers, the OpenCode database) with safe defaults, a never-touch list and a vacuum that waits for OpenCode to close. - **Update bridge**: the updater now also accepts the legacy signature, so older installs (5.0.3-5.0.5) can update again once the rollout completes. 5.0.0 cannot update; install it from the setup once. ## Fixed - **Modpacks update**: the manifest now carries the real Modpacks.exe (it listed a stale 6.2.0 build), so \"Failed to install Modpacks.exe\" is gone. - **Modpacks updater**: rollback copies are only deleted when the target really is the new build; the update marker is written durably or the swap is refused; a cancelled update is honoured and reported as cancelled; the splash can no longer interrupt an open dialog; stale markers say \"try again\" instead of \"reinstall\". - **Modpacks selector**: New pack is validated before the dialog closes (no typed input lost), packs scan after the first paint, recovery is an in-window banner with Retry, message boxes are owned and queued, and a missing PowerShell falls back to the VBS installer. - **Desktop UI**: a press dragged off a pill no longer clicks; one Space/Enter is one click; hover/press no longer stick after disable, hide or capture loss; fonts follow per-monitor DPI (the PerMonitorV2 opt-in now ships with the installer); dialogs share one keyboard contract, with Danger roles that never take Enter. - **Logs**: every log sink is redacted; the diagnostics clipboard clears itself. ## Notes - One version per build: 6.2.3 is this build only. - The site (v30.3.11 line) ships separately with its own version.",
+  "reason": "# CAiS Tools 6.2.4 ## Fixed - **Orchestrator tab layout**: it no longer flashes a broken layout when it opens, the window lays out live while you drag it (instead of jumping when you let go), and narrow widths no longer clip controls. Minimum size scales with DPI. - **Clean up, faster**: the scan no longer walks the whole temp folder for installers (it is pruned, budgeted and flagged \"(partial)\" when trimmed), it checks whether OpenCode is running before touching the database, and it walks each folder once. - **Clean up, cancellable**: Cancel now really stops a running vacuum (the database is left consistent), the cancel flag is checked in the loops, and the dialog says \"Stopping...\", shows one row per phase with live counts, and \"Scan cancelled, nothing was deleted\" instead of a fake \"Freed 0.0 MB\". - **Modpacks Settings**: the description under \"What an install keeps from your game folder\" is no longer clipped, and its text now matches what the installer really does. ## Notes - One version per build: 6.2.4 is this build only. - The site (v30.3.12) ships separately.",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.2.3",
-      "size": 853504,
-      "sha1": "1e624ee9e34963c4383de00aab0cbe3d9fb51ff6",
-      "sha256": "495d051c648783ae73059c33bfcc9eb690724858539c9ca4219fd268448bc9a8"
+      "version": "6.2.4",
+      "size": 862208,
+      "sha1": "399bfd4ebd541afdb0ae5e5cd4b6a8089af8610c",
+      "sha256": "be05edacc292a977f747ddaec6b626ff1027657b0f4f8c24c4ea89e607d5bdb6"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.2.3",
-      "size": 1079296,
-      "sha1": "fc823b746bfad482860a49f33e65cfc8f756d7b0",
-      "sha256": "86a35a172d078ddb601b9971d08903a9d8f625ab7a93984daebc3cbf9c9ea689"
+      "version": "6.2.4",
+      "size": 1088000,
+      "sha1": "8b75fd4bda54b4ee0498aa569b27ba7e8790183d",
+      "sha256": "d7a1fbf17c8ff602453c54c7c56ad15473202cd04b529f038d89e5f5d0cd1880"
     },
     {
       "name": "Modpacks.exe",
-      "version": "6.2.3",
-      "size": 539648,
-      "sha1": "1289c0c0306e86eccae06359030cd6fd80bc090f",
-      "sha256": "d48e81542e3741f0abc91cd08af424de26edeac8e31eab313a4cc4df789fe61e"
+      "version": "6.2.4",
+      "size": 541184,
+      "sha1": "74c7339aea9a0801be173eccd205a5f4d4f6f781",
+      "sha256": "37b1f70479fcbbda6cebb9e43cffd4c052ce338c7b4f0f033ed395b91460b80e"
     }
   ]
 }
