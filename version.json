@@ -1,28 +1,28 @@
 {
-  "version": "6.2.4",
+  "version": "6.2.5",
   "mandatory": false,
-  "reason": "# CAiS Tools 6.2.4 ## Fixed - **Orchestrator tab layout**: it no longer flashes a broken layout when it opens, the window lays out live while you drag it (instead of jumping when you let go), and narrow widths no longer clip controls. Minimum size scales with DPI. - **Clean up, faster**: the scan no longer walks the whole temp folder for installers (it is pruned, budgeted and flagged \"(partial)\" when trimmed), it checks whether OpenCode is running before touching the database, and it walks each folder once. - **Clean up, cancellable**: Cancel now really stops a running vacuum (the database is left consistent), the cancel flag is checked in the loops, and the dialog says \"Stopping...\", shows one row per phase with live counts, and \"Scan cancelled, nothing was deleted\" instead of a fake \"Freed 0.0 MB\". - **Modpacks Settings**: the description under \"What an install keeps from your game folder\" is no longer clipped, and its text now matches what the installer really does. ## Notes - One version per build: 6.2.4 is this build only. - The site (v30.3.12) ships separately.",
+  "reason": "# CAiS Tools 6.2.5 ## Fixed - **Updates restart by themselves**: after an update the app closes, swaps the exe and reopens - no more silent failure while the window is open. A failed update reopens the old version with \"Update failed - still on <version>\", and no console window is left behind. - **Model retries**: a dead or rate-limited model is switched immediately instead of retried many times; a model gets at most 2 attempts, and dead ids from the health list are skipped. - **Modpacks Settings**: the \"game folder to copy from\" row no longer clips its textbox and Browse button at the bottom. ## Notes - One version per build: 6.2.5 is this build only. - The site (v30.3.13) ships separately.",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.2.4",
-      "size": 862208,
-      "sha1": "399bfd4ebd541afdb0ae5e5cd4b6a8089af8610c",
-      "sha256": "be05edacc292a977f747ddaec6b626ff1027657b0f4f8c24c4ea89e607d5bdb6"
+      "version": "6.2.5",
+      "size": 881664,
+      "sha1": "51998197adbca7ef17255b792428237302bdeb64",
+      "sha256": "ba5d67c418bac09ef9e555d044c47b51f5c37d9e49e2905b45ea58de1e0d3097"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.2.4",
-      "size": 1088000,
-      "sha1": "8b75fd4bda54b4ee0498aa569b27ba7e8790183d",
-      "sha256": "d7a1fbf17c8ff602453c54c7c56ad15473202cd04b529f038d89e5f5d0cd1880"
+      "version": "6.2.5",
+      "size": 1107456,
+      "sha1": "62ca71b2d63b90af8988785571805aaee6ef6f65",
+      "sha256": "5c47fa835cf99f22ff3ec197dc5f8fbe3c2808ad98f1c504d92adebc5d436551"
     },
     {
       "name": "Modpacks.exe",
-      "version": "6.2.4",
+      "version": "6.2.5",
       "size": 541184,
-      "sha1": "74c7339aea9a0801be173eccd205a5f4d4f6f781",
-      "sha256": "37b1f70479fcbbda6cebb9e43cffd4c052ce338c7b4f0f033ed395b91460b80e"
+      "sha1": "81670b2ad7a8c07484dc28e66c9abe85a38f19af",
+      "sha256": "4ac4c227b78b2d889ce749c7e907d937a95c037ae169b4b957d326a446f23e79"
     }
   ]
 }
