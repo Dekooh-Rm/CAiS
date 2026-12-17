@@ -1,21 +1,21 @@
 {
-  "version": "6.2.5",
+  "version": "6.2.6",
   "mandatory": false,
-  "reason": "# CAiS Tools 6.2.5 ## Fixed - **Updates restart by themselves**: after an update the app closes, swaps the exe and reopens - no more silent failure while the window is open. A failed update reopens the old version with \"Update failed - still on <version>\", and no console window is left behind. - **Model retries**: a dead or rate-limited model is switched immediately instead of retried many times; a model gets at most 2 attempts, and dead ids from the health list are skipped. - **Modpacks Settings**: the \"game folder to copy from\" row no longer clips its textbox and Browse button at the bottom. ## Notes - One version per build: 6.2.5 is this build only. - The site (v30.3.13) ships separately.",
+  "reason": "# CAiS Tools 6.2.6 ## Fixed - **Modpacks updates work again**: the Hub decided by the local exe's embedded version, which the old Modpacks.exe never had - so it looked \"up to date\" forever. It now compares size and hashes, verifies the download, keeps the old copy until the new one is proven, and says \"Close the Modpacks window, then try the update again\" when the file is in use. ## Notes - One version per build: 6.2.6 is this build only. - The site (v30.3.13) ships separately.",
   "assets": [
     {
       "name": "CaisTools.exe",
-      "version": "6.2.5",
-      "size": 881664,
-      "sha1": "51998197adbca7ef17255b792428237302bdeb64",
-      "sha256": "ba5d67c418bac09ef9e555d044c47b51f5c37d9e49e2905b45ea58de1e0d3097"
+      "version": "6.2.6",
+      "size": 886272,
+      "sha1": "3a2eddea4c9261504ad8b3c2fe053a958db59310",
+      "sha256": "4c1e20cd474ac7014117159ff5443a14cd5e4fad8ac49872b293aeade8c8aa20"
     },
     {
       "name": "CaisTools-Setup.exe",
-      "version": "6.2.5",
-      "size": 1107456,
-      "sha1": "62ca71b2d63b90af8988785571805aaee6ef6f65",
-      "sha256": "5c47fa835cf99f22ff3ec197dc5f8fbe3c2808ad98f1c504d92adebc5d436551"
+      "version": "6.2.6",
+      "size": 1112064,
+      "sha1": "91949e9d88bd4f1c2e1174b486d99e22df3c6985",
+      "sha256": "d4ba340c3ca65f72e29baa031c9e69448245259e52e1d33cae9063839da7c362"
     },
     {
       "name": "Modpacks.exe",
